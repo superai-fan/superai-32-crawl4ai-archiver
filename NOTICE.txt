@@ -1,0 +1,17 @@
+SuperAI 网页归档通 (SuperAI WebArchive Studio)
+Copyright (c) SuperAI Studio.
+
+========================================================================
+Open-Source Attribution Notice (Apache-2.0)
+========================================================================
+
+This product includes software developed by UncleCode (https://x.com/unclecode) as part of the Crawl4AI project (https://github.com/unclecode/crawl4ai).
+
+Upstream Project: unclecode/crawl4ai
+Upstream License: Apache License, Version 2.0
+Copyright (c) UncleCode & Crawl4AI Contributors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at:
+    http://www.apache.org/licenses/LICENSE-2.0

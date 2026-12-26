@@ -1,0 +1,30 @@
+{
+  "id": "superai-32",
+  "slug": "crawl4ai-archiver",
+  "name_en": "SuperAI WebArchive Studio",
+  "name_zh": "SuperAI 网页归档通",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "Apache-2.0",
+  "intent_tags": [
+    "web",
+    "browser",
+    "markdown",
+    "archive",
+    "docs",
+    "网页归档",
+    "文档提取",
+    "知识采集"
+  ],
+  "summary_en": "Clean public web-page and documentation archiver converting URLs into LLM-ready Markdown and structured JSON.",
+  "summary_zh": "公开网页与技术文档一键转干净 Markdown 与结构化 JSON 的本地知识归档助手。",
+  "homepage": "https://superai.fan/plugins/crawl4ai-archiver",
+  "repository": "https://github.com/superai-fan/superai-32-crawl4ai-archiver",
+  "zero_trust_verified": true
+}
